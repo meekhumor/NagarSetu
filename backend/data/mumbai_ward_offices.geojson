@@ -1,0 +1,461 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "R/N",
+        "description": "",
+        "BRD_LINE_N": "022-28920247",
+        "CNTRL_ROOM": "022-28936000",
+        "LOCATION": "Below Sangeetkar Sudhir Phadke Flyover Bridge, Jaywant Sawant Marg, Dahisar (W), Mumbai - 400068.",
+        "OBJECTID": "1",
+        "WARD_NAME": "R/N"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.857354,
+          19.2373401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "L",
+        "description": "",
+        "BRD_LINE_N": "022-26505103",
+        "CNTRL_ROOM": "022-26505109",
+        "LOCATION": "Laxmanrao Yadav Market Building, S V Barve Marg, Kurla (W), Mumbai - 400070.",
+        "OBJECTID": "2",
+        "WARD_NAME": "L"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8790407,
+          19.0703012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "M/E",
+        "description": "",
+        "BRD_LINE_N": "022-25502270",
+        "CNTRL_ROOM": "022-25558789",
+        "LOCATION": "Madhukar Tukaram Marg, Deonar Colony, Govandi, Mumbai - 400043.",
+        "OBJECTID": "3",
+        "WARD_NAME": "M/E"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8445264,
+          19.0850473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "M/W",
+        "description": "",
+        "BRD_LINE_N": "022-25225000",
+        "CNTRL_ROOM": "022-25284000",
+        "LOCATION": "Prakash Thorat Marg, Near Natraj Cinema, Chembur, Mumbai - 400070.",
+        "OBJECTID": "4",
+        "WARD_NAME": "M/W"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8992725,
+          19.0611742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "N",
+        "description": "",
+        "BRD_LINE_N": "022-25010161",
+        "CNTRL_ROOM": "022-25013000",
+        "LOCATION": "Jawahar Road, Ghatkopar (E), Mumbai - 400077.",
+        "OBJECTID": "5",
+        "WARD_NAME": "N"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9064608,
+          19.0838813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "D",
+        "description": "",
+        "BRD_LINE_N": "022-23861426",
+        "CNTRL_ROOM": "022-23864000",
+        "LOCATION": "Jobanputra Compound, Nana Chowk, Grant Road (W), Mumbai 400007.",
+        "OBJECTID": "6",
+        "WARD_NAME": "D"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8130097,
+          18.9626689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "E",
+        "description": "",
+        "BRD_LINE_N": "022-23081471",
+        "CNTRL_ROOM": "022-23014000",
+        "LOCATION": "10, Shaikh Haffizuddin Marg, Byculla (W), Mumbai - 400008.",
+        "OBJECTID": "7",
+        "WARD_NAME": "E"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8313035,
+          18.9719627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "B",
+        "description": "",
+        "BRD_LINE_N": "022-23736622",
+        "CNTRL_ROOM": "022-23794000",
+        "LOCATION": "121, Ramchandra Bhatt Marg, Babulla Tank Cross Lane, Opp J J Hospital, Mumbai - 400009.",
+        "OBJECTID": "8",
+        "WARD_NAME": "B"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.824908,
+          18.946089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G/S",
+        "description": "",
+        "BRD_LINE_N": "022-24305031",
+        "CNTRL_ROOM": "022-24224000",
+        "LOCATION": "Dhanmill Naka, N M Joshi Marg, Mumbai - 400013",
+        "OBJECTID": "9",
+        "WARD_NAME": "G/S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.830528,
+          19.008232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "F/N",
+        "description": "",
+        "BRD_LINE_N": "022-24024353",
+        "CNTRL_ROOM": "022-24084000",
+        "LOCATION": "Plot No.96, Bhau Daji Road, Kings Circle, Matunga (E), Mumbai - 400019.",
+        "OBJECTID": "10",
+        "WARD_NAME": "F/N"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.854605,
+          19.029389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "F/S",
+        "description": "",
+        "BRD_LINE_N": "022-24134560",
+        "CNTRL_ROOM": "022-24103000",
+        "LOCATION": "Junction of Dr. Ambedkar Marg and Jagannath Bhatankar Marg, Parel, Mumbai - 400012.",
+        "OBJECTID": "11",
+        "WARD_NAME": "F/S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8397067,
+          19.0059318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "G/N",
+        "description": "",
+        "BRD_LINE_N": "022-24397800",
+        "CNTRL_ROOM": "022-24397888",
+        "LOCATION": "Harishchandra Yelve Marg, Behind Plaza Cinema, Dadar (W), Mumbai - 400028.",
+        "OBJECTID": "12",
+        "WARD_NAME": "G/N"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8523985,
+          19.1201222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H/E",
+        "description": "",
+        "BRD_LINE_N": "022-26138900",
+        "CNTRL_ROOM": "022-26114000",
+        "LOCATION": "Plot No 137, TPS IV, Road No 2, Prabhat Colony, Santacruz (E), Mumbai 400055.",
+        "OBJECTID": "13",
+        "WARD_NAME": "H/E"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8445264,
+          19.0850473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "H/W",
+        "description": "",
+        "BRD_LINE_N": "022-26422311",
+        "CNTRL_ROOM": "022-26444000",
+        "LOCATION": "Saint Martins Road, Behind Bandra Police Station, Bandra (W), Mumbai - 400050.",
+        "OBJECTID": "14",
+        "WARD_NAME": "H/W"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.846672,
+          19.162738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "R/S",
+        "description": "",
+        "BRD_LINE_N": "022-28056000",
+        "CNTRL_ROOM": "022-28054788",
+        "LOCATION": "Mahatma Gandhi Cross Road No 2, Near Sardar V Patel Swimming Pool, Kandivali (W), Mumbai - 400067.",
+        "OBJECTID": "15",
+        "WARD_NAME": "R/S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8453157,
+          19.2039294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "S",
+        "description": "",
+        "BRD_LINE_N": "022-25947570",
+        "CNTRL_ROOM": "022-25954000",
+        "LOCATION": "Lal Bahadur Shastri Marg, Mangatram Petrol Pump, Bhandup (W), Mumbai - 400078.",
+        "OBJECTID": "16",
+        "WARD_NAME": "S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.857354,
+          19.2373401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "T",
+        "description": "",
+        "BRD_LINE_N": "022-25645291",
+        "CNTRL_ROOM": "022-25694000",
+        "LOCATION": "Lala Devidayal Marg, Near Panch Rasta, Mulund (W), Mumbai 400080.",
+        "OBJECTID": "17",
+        "WARD_NAME": "T"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.950793,
+          19.1756072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "A",
+        "description": "",
+        "BRD_LINE_N": "022-22661353",
+        "CNTRL_ROOM": "022-22624000",
+        "LOCATION": "134 / E, Shahid Bhagat Singh Marg, Near Reserve Bank of, Mumbai - 400001.",
+        "OBJECTID": "18",
+        "WARD_NAME": "A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8364757,
+          18.9337784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "C",
+        "description": "",
+        "BRD_LINE_N": "022-22014022",
+        "CNTRL_ROOM": "022-22014000",
+        "LOCATION": "76, Shrikant Palekar Marg, Chandanwadi, Mumbai - 400002.",
+        "OBJECTID": "19",
+        "WARD_NAME": "C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.824908,
+          18.946089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "K/E",
+        "description": "",
+        "BRD_LINE_N": "022-26816730",
+        "CNTRL_ROOM": "022-26847000",
+        "LOCATION": "Azad Road, Gundavali, Andheri (E), Mumbai - 400069.",
+        "OBJECTID": "20",
+        "WARD_NAME": "K/E"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8523985,
+          19.1201222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "K/W",
+        "description": "",
+        "BRD_LINE_N": "022-26239131",
+        "CNTRL_ROOM": "022-",
+        "LOCATION": "Paliram Road, Near S.V. Road, Opp. Andheri Railway Station, Andheri (W), Mumbai, 400058",
+        "OBJECTID": "21",
+        "WARD_NAME": "K/W"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8445761,
+          19.1194398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "P/N",
+        "description": "",
+        "BRD_LINE_N": "022-28823266",
+        "CNTRL_ROOM": "022-28826000",
+        "LOCATION": "Liberty Garden, Mamlatdar Wadi Marg, Malad (W), Mumbai - 400064.",
+        "OBJECTID": "22",
+        "WARD_NAME": "P/N"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8423262,
+          19.1877256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "P/S",
+        "description": "",
+        "BRD_LINE_N": "022-28737000",
+        "CNTRL_ROOM": "022-28727000",
+        "LOCATION": "CTS No 746, Village Pahadi, S V Road, Goregaon (W), Mumbai - 400104.",
+        "OBJECTID": "23",
+        "WARD_NAME": "P/S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.846672,
+          19.162738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "R/C",
+        "description": "",
+        "BRD_LINE_N": "022-28946000",
+        "CNTRL_ROOM": "022-28931188",
+        "LOCATION": "R/central ward chandaverkar road near Borivali Station Borivali (W)",
+        "OBJECTID": "24",
+        "WARD_NAME": "R/C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8559373,
+          19.2313009
+        ]
+      }
+    }
+  ]
+}

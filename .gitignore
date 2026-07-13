@@ -1,0 +1,10 @@
+backend/.env
+.venv/
+backend/models/civic_classifier.pt
+backend/models/ward_risk_predictor.pkl
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+dj_env
+data/balanced_dataset_garbage
